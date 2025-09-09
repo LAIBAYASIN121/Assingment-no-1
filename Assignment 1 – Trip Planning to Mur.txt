@@ -1,0 +1,68 @@
+Assignment 1 – Trip Planning to Murree
+
+Q.1: How can you break down the trip planning process into smaller, manageable tasks?
+ 
+Decomposition
+
+Decide travel dates
+
+Arrange transport (bus/car)
+
+Book hotel/accommodation
+
+Prepare budget (food, travel, shopping)
+
+Pack essential items (clothes, medicines, documents)
+
+Plan activities (sightseeing, shopping, hiking)
+
+Q.2: What patterns can you identify from your past travel experiences?
+
+Pattern Recognition
+
+Always need advance hotel booking to avoid last-minute issues
+
+Budget often exceeds if shopping is not controlled
+
+Travel is smoother if transport is booked early
+
+Weather conditions strongly affect trip enjoyment
+
+Keeping some snacks and medicines always helps
+
+Q.3: What are the essential elements to consider when planning a trip?
+
+Abstraction (focus only on important details)
+
+Budget (transport, stay, food, shopping)
+
+Safety (first aid, emergency contacts, weather updates)
+
+Comfort (warm clothes, good accommodation)
+
+Time management (leave early to avoid traffic, make proper schedule)
+
+
+Q.4: How can you create a step-by-step plan to ensure a successful trip?
+
+Algorithm Design
+
+Step-by-Step Plan (Algorithm):
+
+Select dates for the weekend trip.
+
+Check weather forecast for Murree.
+
+Arrange transport (car/bus booking).
+
+Book hotel rooms in advance.
+
+Prepare budget (travel, stay, food, shopping).
+
+Make a packing list (clothes, shoes, medicines, documents).
+
+Leave early in the morning to avoid traffic.
+
+Enjoy sightseeing and activities in Murree.
+
+Return home safely on time.
